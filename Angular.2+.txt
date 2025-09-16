@@ -1,0 +1,138 @@
+1. What is Angular?
+
+Angular is a TypeScript-based open-source front-end framework developed by Google for building dynamic web applications.
+
+2. What are the key features of Angular?
+
+· Key features include the following
+
+· Two-way data binding
+· Modular architecture
+
+· Dependency injection
+
+· Directives, routing
+
+· Reactive programming
+
+3. What is the difference between AngularJS and Angular?
+
+. AngularJS is based on JavaScript and uses controllers, whereas Angular (2+) is based on TypeScript and follows a
+component-based architecture.
+
+4.What is the role of TypeScript in Angular?
+
+· TypeScript provides static typing, classes, interfaces, and other object-oriented programming features that enhance
+Angular development.
+
+5. What is an Angular component?
+
+. An Angular component is a basic building block that controls a section of the UI, consisting of an HTML template, a CSS file, and a TypeScript class.
+ 
+6. How does Angular help in creating a single-page application (SPA)?
+
+· Angular provides built-in routing, lazy loading, and state management, which help in efficiently creating SPAs.
+
+7. If you want to display a list of items dynamically in Angular, how would you do it?
+
+· Use *ngFor directive in the template to loop through an array and render the items dynamically.
+
+8. What could be the possible reasons for not updating the UI after a variable
+change?
+
+· Possible reasons include missing ChangeDetectionStrategy.OnPush, incorrect reference changes, or asynchronous
+updates not triggering change detection.
+
+9. How to handle a scenario where a user enters an invalid input in an Angular form?
+
+· Use Angular's reactive or template-driven form validation to show error messages dynamically.
+
+10. How would you call an API to fetch data when a button is clicked?
+
+. Use Angular's HttpClient service within a method bound to the button click event using event binding.
+
+11. What is a directive in Angular?
+
+. Directives are special markers in Angular that modify the behavior of elements, such as structural (*nglf, *ngFor) and attribute directives.
+
+12. What is a lifecycle hook in Angular?
+
+· Lifecycle hooks like ngOnlnit(), ngOnDestroy(), and ngAfterViewInit() allow developers to run code at different stages of a component's life.
+
+13. What is the difference between nglf and ngSwitch?
+
+· nglf conditionally renders elements based on a Boolean expression, whereas ngSwitch is used for multiple conditional checks.
+
+14. How does data binding work in Angular?
+
+. Angular supports property binding ([property]), event binding ((event)), two-way binding ([(ngModel)]), and
+interpolation ({{ value }}).
+
+15. What is an Angular module?
+
+· An Angular module (NgModule) is a container for components, services, directives, and pipes, defining the structure of an Angular application.
+
+16. How would you share data between parent and child components?
+
+· Use @Input() for passing data from parent to child and
+@Output() with EventEmitter for child-to-parent communication.
+
+17. A component's event is not triggering when clicked. What could be wrong?
+
+· Possible issues include incorrect event binding, event bubbling prevention, or missing function implementation in the component class.
+
+18. How to apply a directive to dynamically changes the background color of an
+element?
+
+· Create a custom directive using @Directive() and manipulate ElementRef and Renderer2 to change styles dynamically.
+
+19. How do you to detect changes when a user types in an input field?
+
+. Use Angular's two-way binding with [(ngModel)] or reactive forms with FormControl to listen to changes.
+
+20. How to prevent unnecessary re-renders in an Angular application?
+
+· Implement ChangeDetectionStrategy.OnPush to minimize change detection cycles and use memoization techniques.
+
+21. What is Dependency Injection (DI) in Angular?
+
+· DI is a design pattern where dependencies are injected into components instead of being created manually.
+
+22. What are Angular Services and why are they used?
+
+· Services are reusable business logic units that share data and methods across components.
+
+23. What is lazy loading in Angular?
+
+. Lazy loading loads modules dynamically when needed, improving performance by reducing the initial load t
+
+24. How do you optimize an Angular application for better performance?
+
+· Strategies include lazy loading, Ahead-of-Time (AOT) compilation, reducing change detection cycles, and optimizing bundle sizes.
+
+25. What is an Observable in Angular, and how does it differ from a Promise?
+
+· Observables are asynchronous data streams that allow multiple values over time, whereas Promises resolve a single value.
+
+26. You have an API with large amounts of data. How would you optimize data
+fetching?
+
+· Use pagination, lazy loading, and RxJS operators like debounceTime and switchMap.
+
+27. A user reports a memory leak in an Angular application. How would you
+debug it?
+
+· Use ngOnDestroy() to unsubscribe from Observables and detach event listeners to prevent memory leaks.
+
+28. How would you handle multiple API calls and return the combined result?
+
+· Use RxJS operators like forkJoin, combineLatest, or mergeMap to combine multiple API responses.
+
+29. An App needs to handle offline scenarios where API calls fail. What would you do?
+
+. Implement a caching mechanism with IndexedDB, localStorage, or service workers.
+
+30. What steps would you take to analyze and improve performance of slow rendering?
+
+. Profile performance using Chrome DevTools, optimize DOM rendering, use trackBy in *ngFor, and reduce
+redundant computations.
