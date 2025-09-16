@@ -1,0 +1,120 @@
+🚀 Java + Spring Boot Interview Cheat Sheet (Quick Revision)
+🔹 Core Java & OOP
+
+OOP pillars: Encapsulation, Abstraction, Inheritance, Polymorphism.
+
+Overloading (compile-time) vs Overriding (runtime).
+
+== vs equals() → Ref vs content.
+
+Immutable class → final class, private final fields, no setters, defensive copies.
+
+final / finally / finalize() → const / cleanup block / GC hook.
+
+🔹 Collections Framework
+
+ArrayList vs LinkedList → fast read vs fast insert/delete.
+
+HashMap → not thread-safe, allows null.
+
+Hashtable → thread-safe, no null.
+
+ConcurrentHashMap → thread-safe, high performance.
+
+Comparable vs Comparator → natural vs custom ordering.
+
+Fail-fast vs Fail-safe → CME vs works on copy.
+
+🔹 Multithreading & Concurrency
+
+Thread creation → extend Thread, implement Runnable, ExecutorService.
+
+volatile → visibility, no atomicity.
+
+synchronized → mutual exclusion.
+
+wait(), notify(), notifyAll() → inter-thread communication.
+
+Deadlock → cyclic lock wait → avoid with lock ordering / tryLock.
+
+ExecutorService + ThreadPool → reuses threads.
+
+Callable vs Runnable → returns value vs void.
+
+🔹 Exception Handling
+
+Checked → must handle (IOException).
+
+Unchecked → runtime (NPE).
+
+throw → inside method, throws → method signature.
+
+try-with-resources → auto-closes resources.
+
+🔹 Java 8+ Features
+
+Lambda → (x,y) -> x+y.
+
+Streams → map, filter, reduce.
+
+map() vs flatMap() → 1:1 vs 1:many.
+
+Optional → avoid NPE.
+
+Functional Interfaces → Predicate, Supplier, Consumer, Function.
+
+Default & static methods in interfaces.
+
+ParallelStream → uses fork/join pool.
+
+🔹 JVM, Memory & Performance
+
+JDK = JRE + compiler + tools.
+
+JRE = JVM + libs.
+
+JVM = runtime engine.
+
+Heap vs Stack → objects vs local vars.
+
+GC → Mark-Sweep, G1 (default).
+
+ClassLoader → Bootstrap, Extension, Application.
+
+JIT Compiler → compiles hot code to native.
+
+🔹 Spring Framework / Boot
+
+Spring vs Spring Boot → manual config vs auto config + embedded server.
+
+IoC/DI → constructor/setter injection.
+
+Scopes → singleton, prototype.
+
+Stereotypes → @Component, @Service, @Repository.
+
+@Transactional propagation → REQUIRED, REQUIRES_NEW, NESTED.
+
+Auto Configuration → based on classpath.
+
+🔹 Hibernate / JPA
+
+Lazy vs Eager fetch → on demand vs immediate.
+
+Entity states → Transient, Persistent, Detached, Removed.
+
+1st-level cache → Session, default.
+
+2nd-level cache → SessionFactory level.
+
+HQL vs SQL → object-oriented vs table-based.
+
+🔹 Spring Security
+
+Authentication = who are you?
+
+Authorization = what can you do?
+
+Works via filters (SecurityContext).
+
+Supports JWT, OAuth2, LDAP, DB auth.
